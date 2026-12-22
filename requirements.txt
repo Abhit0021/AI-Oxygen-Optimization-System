@@ -1,0 +1,15 @@
+pandas
+numpy
+geopandas
+shapely
+scikit-learn
+statsmodels
+matplotlib
+folium
+networkx
+osmnx
+ortools
+requests
+ipywidgets
+gradio
+openpyxl
