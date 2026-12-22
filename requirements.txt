@@ -1,5 +1,6 @@
 pandas
 numpy
+protobuf
 geopandas
 shapely
 scikit-learn
@@ -13,3 +14,5 @@ requests
 ipywidgets
 gradio
 openpyxl
+geopy
+streamlit-folium
